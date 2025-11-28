@@ -1,0 +1,20 @@
+# Ignore virtual environments
+finenv/
+venv/
+.env/
+
+# Ignore Python cache
+__pycache__/
+*.pyc
+
+# Ignore Chroma DB
+chroma_db/
+
+# Ignore Streamlit logs
+.streamlit/
+
+# Ignore large data files (optional)
+Data/
+
+# VSCode settings (optional)
+.vscode/

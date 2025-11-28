@@ -1,0 +1,8 @@
+# Required library..
+langchain
+langchain-community
+chromadb
+pypdf
+ollama 
+tiktoken
+streamlit
